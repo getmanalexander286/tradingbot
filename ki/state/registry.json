@@ -2,7 +2,7 @@
  "strategies": {
   "S001": {
    "name": "EMA Trend Following",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -83,12 +83,52 @@
      "R_std": 1.736378453326918,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "fast": 20,
+      "slow": 100,
+      "stop": 3.0
+     },
+     "verdict": "UNCLEAR",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 230,
+      "start_equity": 2400.0,
+      "end_equity": 2404.4556090519386,
+      "total_return": 0.0018565037716411492,
+      "cagr": 0.0006967401914479421,
+      "sharpe": 0.04342070551597865,
+      "sortino": 0.04643172628335992,
+      "max_drawdown": 0.033773231120688196,
+      "avg_drawdown": 0.014437061982033815,
+      "recovery_factor": 0.054969681905973324,
+      "win_rate": 0.1956521739130435,
+      "loss_rate": 0.8043478260869565,
+      "avg_win": 3.97684009205996,
+      "avg_loss": -0.9432551085986987,
+      "profit_factor": 1.0255332550379757,
+      "expectancy": 0.019372213269299846,
+      "expectancy_R": 0.01118757305026769,
+      "avg_bars_held": 24.317391304347826,
+      "fees_paid": 28.737984407715746
+     },
+     "R_mean": 0.01118757305026769,
+     "R_std": 1.7200905305920553,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S002": {
    "name": "RSI Mean Reversion",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -171,12 +211,53 @@
      "R_std": 1.1258131450972741,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "entry": 30,
+      "exit_": 60,
+      "stop": 2.0,
+      "hold": 20
+     },
+     "verdict": "INSUFFICIENT",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 22,
+      "start_equity": 2400.0,
+      "end_equity": 2398.4558969371737,
+      "total_return": -0.0006433762761776096,
+      "cagr": -0.00024164560969552884,
+      "sharpe": -0.07565007179726287,
+      "sortino": -0.03730981771105102,
+      "max_drawdown": 0.004582149070384567,
+      "avg_drawdown": 0.0017175373001318375,
+      "recovery_factor": -0.14040928531458993,
+      "win_rate": 0.5,
+      "loss_rate": 0.5,
+      "avg_win": 2.01489320472673,
+      "avg_loss": -2.1552662104381626,
+      "profit_factor": 0.9348697599249723,
+      "expectancy": -0.0701865028557163,
+      "expectancy_R": -0.038676886524848575,
+      "avg_bars_held": 10.409090909090908,
+      "fees_paid": 4.1263468395241425
+     },
+     "R_mean": -0.038676886524848575,
+     "R_std": 1.1346188155722505,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S003": {
    "name": "Donchian Volatility Breakout",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -257,12 +338,52 @@
      "R_std": 1.779523284109126,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "n": 55,
+      "exit_n": 20,
+      "stop": 2.5
+     },
+     "verdict": "UNCLEAR",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 114,
+      "start_equity": 2400.0,
+      "end_equity": 2405.6674050921683,
+      "total_return": 0.0023614187884035687,
+      "cagr": 0.0008860937716841377,
+      "sharpe": 0.05602356791832411,
+      "sortino": 0.06497694740604605,
+      "max_drawdown": 0.027125285621337425,
+      "avg_drawdown": 0.011476883157708815,
+      "recovery_factor": 0.08705599717431244,
+      "win_rate": 0.3333333333333333,
+      "loss_rate": 0.6666666666666666,
+      "avg_win": 4.13249061532637,
+      "avg_loss": -1.9916741880293893,
+      "profit_factor": 1.0374414249489161,
+      "expectancy": 0.04971407975586361,
+      "expectancy_R": 0.033357645340807825,
+      "avg_bars_held": 34.526315789473685,
+      "fees_paid": 19.300027705353255
+     },
+     "R_mean": 0.033357645340807825,
+     "R_std": 1.7831931400875334,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S004": {
    "name": "Momentum + Volume Confirmation",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -343,12 +464,52 @@
      "R_std": 1.6284842635565004,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "lb": 60,
+      "vmult": 1.2,
+      "stop": 2.5
+     },
+     "verdict": "UNCLEAR",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 223,
+      "start_equity": 2400.0,
+      "end_equity": 2412.3634907758483,
+      "total_return": 0.005151454489936702,
+      "cagr": 0.0019313424451263828,
+      "sharpe": 0.07834373937392673,
+      "sortino": 0.08903859484120898,
+      "max_drawdown": 0.048092857836513736,
+      "avg_drawdown": 0.02179071569264487,
+      "recovery_factor": 0.10711475095633727,
+      "win_rate": 0.3094170403587444,
+      "loss_rate": 0.6905829596412556,
+      "avg_win": 3.258710342588906,
+      "avg_loss": -1.3797891094986143,
+      "profit_factor": 1.0581845494233166,
+      "expectancy": 0.05544166267196381,
+      "expectancy_R": 0.028689825224010163,
+      "avg_bars_held": 25.16591928251121,
+      "fees_paid": 32.54458260691238
+     },
+     "R_mean": 0.028689825224010163,
+     "R_std": 1.6156640158599502,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S005": {
    "name": "Liquidity Sweep / Stop Hunt Reversal (SMC)",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -431,12 +592,53 @@
      "R_std": 1.2455720500286804,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "n": 50,
+      "tp": 3.0,
+      "stop": 1.5,
+      "hold": 30
+     },
+     "verdict": "NO_EDGE",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 246,
+      "start_equity": 2400.0,
+      "end_equity": 2241.301239035933,
+      "total_return": -0.06612448373502788,
+      "cagr": -0.025362566407594045,
+      "sharpe": -1.3401980522412582,
+      "sortino": -1.3901068231933587,
+      "max_drawdown": 0.0737553765372091,
+      "avg_drawdown": 0.018149200129878373,
+      "recovery_factor": -0.8965378097102998,
+      "win_rate": 0.2845528455284553,
+      "loss_rate": 0.7154471544715447,
+      "avg_win": 2.9303897890673065,
+      "avg_loss": -2.0671934443112407,
+      "profit_factor": 0.5638059379691552,
+      "expectancy": -0.6451169144880772,
+      "expectancy_R": -0.3497420302608437,
+      "avg_bars_held": 9.325203252032521,
+      "fees_paid": 47.092819004533276
+     },
+     "R_mean": -0.3497420302608437,
+     "R_std": 1.199682816531489,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S006": {
    "name": "Bollinger Band Mean Reversion",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -519,12 +721,53 @@
      "R_std": 0.7145033616708136,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "n": 20,
+      "k": 2.5,
+      "stop": 3.0,
+      "hold": 20
+     },
+     "verdict": "NO_EDGE",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 173,
+      "start_equity": 2400.0,
+      "end_equity": 2357.2952394418194,
+      "total_return": -0.017793650232575287,
+      "cagr": -0.0067192573900133334,
+      "sharpe": -0.7799400660070943,
+      "sortino": -0.7290225923775172,
+      "max_drawdown": 0.021496708492747207,
+      "avg_drawdown": 0.004989828893512315,
+      "recovery_factor": -0.8277383599716533,
+      "win_rate": 0.48554913294797686,
+      "loss_rate": 0.5144508670520231,
+      "avg_win": 0.9674776672690745,
+      "avg_loss": -1.3929537596492425,
+      "profit_factor": 0.6555314438883759,
+      "expectancy": -0.24684832692589775,
+      "expectancy_R": -0.1254633475279236,
+      "avg_bars_held": 10.173410404624278,
+      "fees_paid": 16.104720809561734
+     },
+     "R_mean": -0.1254633475279236,
+     "R_std": 0.7032281454958086,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S007": {
    "name": "Time-Series Momentum (vol-gefiltert)",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -603,12 +846,51 @@
      "R_std": 1.1037098870955402,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "lb": 180,
+      "stop": 4.0
+     },
+     "verdict": "NO_EDGE",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 319,
+      "start_equity": 2400.0,
+      "end_equity": 2360.3843464843517,
+      "total_return": -0.016506522298186832,
+      "cagr": -0.006230672558512396,
+      "sharpe": -0.29126290923810133,
+      "sortino": -0.31225558747087323,
+      "max_drawdown": 0.04001262456968724,
+      "avg_drawdown": 0.012048140387843308,
+      "recovery_factor": -0.4125328562098834,
+      "win_rate": 0.2006269592476489,
+      "loss_rate": 0.799373040752351,
+      "avg_win": 2.3623877102204416,
+      "avg_loss": -0.7482684979206127,
+      "profit_factor": 0.7923800020785913,
+      "expectancy": -0.12418700161645134,
+      "expectancy_R": -0.06679439627028816,
+      "avg_bars_held": 21.495297805642632,
+      "fees_paid": 27.871354050683163
+     },
+     "R_mean": -0.06679439627028816,
+     "R_std": 1.1003252317396102,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S008": {
    "name": "ML Logistic Regression",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -689,12 +971,52 @@
      "R_std": 0.5466112520944361,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "thr": 0.6,
+      "stop": 2.5,
+      "hold": 10
+     },
+     "verdict": "NO_EDGE",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 158,
+      "start_equity": 2400.0,
+      "end_equity": 2391.621726874625,
+      "total_return": -0.0034909471355729638,
+      "cagr": -0.0013123325501586125,
+      "sharpe": -0.1694734469149434,
+      "sortino": -0.09376303152220322,
+      "max_drawdown": 0.01358810129575827,
+      "avg_drawdown": 0.0040701794834740596,
+      "recovery_factor": -0.2569120629578111,
+      "win_rate": 0.5126582278481012,
+      "loss_rate": 0.4873417721518987,
+      "avg_win": 0.6896302820024606,
+      "avg_loss": -0.8342639736048606,
+      "profit_factor": 0.8695751640600958,
+      "expectancy": -0.05302704509730988,
+      "expectancy_R": -0.025654489661867497,
+      "avg_bars_held": 3.4240506329113924,
+      "fees_paid": 12.653415004310107
+     },
+     "R_mean": -0.025654489661867497,
+     "R_std": 0.5298138674062276,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   },
   "S009": {
    "name": "ML Gradient Boosting",
-   "active_version": 2,
+   "active_version": 3,
    "versions": [
     {
      "created": "2026-11-25T09:40:34+00:00",
@@ -775,20 +1097,60 @@
      "R_std": 0.4778351765569816,
      "p_adj": 1.0,
      "version": 2
+    },
+    {
+     "created": "2026-12-06T04:14:46+00:00",
+     "params": {
+      "thr": 0.6,
+      "stop": 2.5,
+      "hold": 10
+     },
+     "verdict": "NO_EDGE",
+     "data": "kraken+yahoo",
+     "data_range": [
+      "2021-11-25",
+      "2026-12-05"
+     ],
+     "code_hash": "f17bd959bb",
+     "oos": {
+      "n_trades": 312,
+      "start_equity": 2400.0,
+      "end_equity": 2341.1397302448636,
+      "total_return": -0.024525112397973503,
+      "cagr": -0.009281009542512653,
+      "sharpe": -1.003360424012059,
+      "sortino": -0.7498547893633499,
+      "max_drawdown": 0.02590379075516913,
+      "avg_drawdown": 0.01274693357345535,
+      "recovery_factor": -0.9467769651852784,
+      "win_rate": 0.4807692307692308,
+      "loss_rate": 0.5192307692307693,
+      "avg_win": 0.545450921179388,
+      "avg_loss": -0.8683821477286674,
+      "profit_factor": 0.5815954998167233,
+      "expectancy": -0.1886547107536408,
+      "expectancy_R": -0.09430667355595912,
+      "avg_bars_held": 3.2371794871794872,
+      "fees_paid": 26.696469563293984
+     },
+     "R_mean": -0.09430667355595912,
+     "R_std": 0.48548212680523495,
+     "p_adj": 1.0,
+     "version": 3
     }
    ]
   }
  },
  "hybrid": {
-  "version": 2,
-  "created": "2026-11-29T04:13:27+00:00",
+  "version": 3,
+  "created": "2026-12-06T04:14:46+00:00",
   "table": {
    "krypto:SIDEWAYS": [
     {
      "sid": "S008",
      "n": 29,
-     "mean": 0.0034537366277316715,
-     "t": 2.9335638177540253
+     "mean": 0.0037130435166903802,
+     "t": 3.020332322918004
     }
    ]
   },
@@ -822,6 +1184,13 @@
    "markets": 24,
    "code_hash": "f17bd959bb",
    "seconds": 21.7
+  },
+  {
+   "time": "2026-12-06T04:14:46+00:00",
+   "data": "kraken+yahoo",
+   "markets": 24,
+   "code_hash": "f17bd959bb",
+   "seconds": 30.2
   }
  ]
 }
