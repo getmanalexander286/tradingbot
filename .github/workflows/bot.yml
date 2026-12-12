@@ -1,5 +1,13 @@
 name: Trading Bot
 
+# Der Auftrag laeuft mehrere Stunden am Stueck und prueft darin selbst alle
+# 2 Minuten. Grund: GitHubs Zeitplan ist unzuverlaessig - eingestellte
+# 5 Minuten wurden in der Praxis zu durchschnittlich 76 Minuten.
+#
+# Der Zeitplan dient nur noch dazu, den naechsten Lauf anzustossen, wenn der
+# vorige zu Ende ist. Die Gruppe unten sorgt dafuer, dass immer genau ein
+# Lauf aktiv ist und hoechstens einer wartet.
+
 on:
   schedule:
     - cron: '*/5 * * * *'
@@ -13,9 +21,9 @@ permissions:
   contents: write
 
 jobs:
-  durchlauf:
+  dauerlauf:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 345        # etwas mehr als die Laufzeit im Script
 
     steps:
       - name: Repository holen
@@ -30,25 +38,5 @@ jobs:
       - name: Pakete installieren
         run: pip install -r requirements.txt
 
-      - name: Bot ausfuehren
-        run: python trader.py
-
-      - name: Dashboard erzeugen
-        run: python build_dashboard.py
-
-      - name: Stand zurueckschreiben
-        run: |
-          git config user.name "trading-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add state docs
-          if git diff --staged --quiet; then
-            echo "Keine Aenderung."
-          else
-            git commit -m "Durchlauf $(date -u '+%Y-%m-%d %H:%M UTC')"
-            for versuch in 1 2 3; do
-              if git push; then exit 0; fi
-              git pull --rebase --autostash || true
-              sleep 5
-            done
-            echo "Push fehlgeschlagen." && exit 1
-          fi
+      - name: Bot laufen lassen
+        run: python runner.py
