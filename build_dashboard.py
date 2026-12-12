@@ -25,8 +25,9 @@ T = {
     'serie2': ('#eb6834', '#d95926'),
     'serie3': ('#1baf7a', '#199e70'),
     'serie4': ('#8a5cd6', '#9b6fe8'),
+    'serie5': ('#eda100', '#c98500'),
 }
-SERIEN = ['serie1', 'serie2', 'serie3', 'serie4']
+SERIEN = ['serie1', 'serie2', 'serie3', 'serie4', 'serie5']
 
 
 def lade_json(name, standard):
@@ -274,8 +275,11 @@ def main():
 
         erg = gesamt - start
         zf = st.get('zeitfenster', '1d')
+        trendtext = (f" &middot; Trendfilter {st['trend_zeitfenster']}"
+                     if st.get('trend_zeitfenster') else '')
         zf_text = {'1d': 'Tageskerzen', '1h': 'Stundenkerzen',
-                   '15m': '15-Minuten-Kerzen', '5m': '5-Minuten-Kerzen'}.get(zf, zf)
+                   '15m': '15-Minuten-Kerzen', '5m': '5-Minuten-Kerzen',
+                   '2m': '2-Minuten-Kerzen', '1m': '1-Minuten-Kerzen'}.get(zf, zf)
 
         karten.append(f"""
 <div class="karte" style="border-left:3px solid var(--{farbe})">
@@ -285,7 +289,7 @@ def main():
   <div class="neben">{inv}/{anzahl} investiert &middot; {len(trades)} Trades
     &middot; Treffer {quote} &middot; Schnitt {schnitt}</div>
   <div class="neben" style="color:var(--muted)">{zf_text}
-    &middot; Stop-Loss {st.get('stop_loss', cfg['stop_loss'])*100:.0f} %</div>
+    &middot; Stop-Loss {st.get('stop_loss', cfg['stop_loss'])*100:.0f} %{trendtext}</div>
 </div>""")
 
         bloecke.append(f"""

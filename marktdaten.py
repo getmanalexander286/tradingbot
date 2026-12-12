@@ -10,14 +10,27 @@ import time
 from datetime import datetime, timezone
 
 # Wie viele Kerzen je Zeitfenster geholt werden
-TIEFE = {'1d': 400, '1h': 500, '15m': 500, '5m': 500}
+TIEFE = {'1d': 400, '1h': 500, '15m': 500, '5m': 500, '2m': 720, '1m': 720}
 
 # Umrechnung der Zeitfenster fuer Yahoo Finance
 YAHOO = {'1d': ('2y', '1d'), '1h': ('1mo', '1h'),
-         '15m': ('5d', '15m'), '5m': ('5d', '5m')}
+         '15m': ('5d', '15m'), '5m': ('5d', '5m'),
+         '2m': ('5d', '2m'), '1m': ('5d', '1m')}
 
 # Ab wann ein Kurs als veraltet gilt (Minuten)
-FRISCHE = {'1d': 60 * 36, '1h': 150, '15m': 45, '5m': 20}
+FRISCHE = {'1d': 60 * 36, '1h': 150, '15m': 45, '5m': 20, '2m': 12, '1m': 8}
+
+# Kraken liefert keine 2-Minuten-Kerzen. Diese werden aus 1-Minuten-Kerzen
+# zusammengefasst: je zwei Minuten ergeben eine Kerze, der Schlusskurs ist
+# der der zweiten Minute.
+ERSATZ_KRYPTO = {'2m': ('1m', 2)}
+
+
+def zusammenfassen(schlusskurse, faktor):
+    """Fasst je <faktor> Kerzen zu einer zusammen, am aktuellen Rand ausgerichtet."""
+    if faktor <= 1 or not schlusskurse:
+        return list(schlusskurse)
+    return list(reversed(schlusskurse[::-1][::faktor]))
 
 
 def jetzt_utc():
@@ -41,9 +54,11 @@ def krypto_holen(boerse, maerkte, zeitfenster):
 
         reihen = {}
         for zf in zeitfenster:
+            quelle, faktor = ERSATZ_KRYPTO.get(zf, (zf, 1))
             try:
-                kerzen = boerse.fetch_ohlcv(markt, timeframe=zf, limit=TIEFE.get(zf, 300))
-                reihen[zf] = [k[4] for k in kerzen]
+                kerzen = boerse.fetch_ohlcv(markt, timeframe=quelle,
+                                            limit=TIEFE.get(quelle, 300))
+                reihen[zf] = zusammenfassen([k[4] for k in kerzen], faktor)
             except Exception as fehler:
                 print(f"  {markt} [{zf}]: {fehler}")
                 reihen[zf] = []

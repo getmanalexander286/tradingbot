@@ -8,7 +8,7 @@ gebuehr: 0.0026          # 0,26 % pro Trade
 stop_loss: 0.08          # Notverkauf bei 8 % Verlust
 take_profit: 0.0         # 0 = aus
 
-# --- Vier Strategien, gleiche Kurse, getrennte Depots ---
+# --- Fuenf Strategien, gleiche Kurse, getrennte Depots ---
 strategien:
   - name: Langsam MA20/50
     kuerzel: langsam
@@ -36,6 +36,21 @@ strategien:
     tagesschluss: true            # abends alles glattstellen
     mindesthaltedauer_minuten: 30 # verhindert Hin- und Herspringen
     stop_loss: 0.03               # engerer Stop als die anderen
+
+  # Zweiter Daytrader: Einstieg auf 2-Minuten-Kerzen, aber nur wenn der
+  # Trend auf 5-Minuten-Kerzen nach oben zeigt. Dreht der 5-Minuten-Trend,
+  # wird sofort verkauft.
+  - name: Daytrader 2/5min
+    kuerzel: day2
+    zeitfenster: 2m
+    ma_schnell: 9
+    ma_langsam: 21
+    trend_zeitfenster: 5m         # Trendfilter
+    trend_ma_schnell: 20
+    trend_ma_langsam: 50
+    tagesschluss: true
+    mindesthaltedauer_minuten: 10
+    stop_loss: 0.02               # engster Stop von allen
 
 # --- Kryptowaehrungen (Kraken, 24/7) ---
 krypto:

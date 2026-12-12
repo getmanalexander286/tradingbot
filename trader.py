@@ -120,6 +120,12 @@ def strategie_durchlaufen(st, zustand, daten, cfg, zeit, zeitpunkt):
     mindesthaltedauer = st.get('mindesthaltedauer_minuten', 0)
     gebuehr = cfg['gebuehr']
 
+    # Optionaler Trendfilter auf einem groesseren Zeitfenster:
+    # gekauft wird nur, wenn dort ebenfalls Aufwaertstrend herrscht.
+    trend_zf = st.get('trend_zeitfenster')
+    trend_schnell = st.get('trend_ma_schnell', 0)
+    trend_langsam = st.get('trend_ma_langsam', 0)
+
     signale = {}
 
     for symbol, d in daten.items():
@@ -133,6 +139,12 @@ def strategie_durchlaufen(st, zustand, daten, cfg, zeit, zeitpunkt):
         sig, ma_s, ma_l = signal_berechnen(d['reihen'].get(zf, []),
                                            st['ma_schnell'], st['ma_langsam'])
         signale[symbol] = {'signal': sig, 'ma_schnell': ma_s, 'ma_langsam': ma_l}
+
+        trend = None
+        if trend_zf and trend_langsam:
+            trend, _, _ = signal_berechnen(d['reihen'].get(trend_zf, []),
+                                           trend_schnell, trend_langsam)
+            signale[symbol]['trend'] = trend
 
         def verkaufen(grund):
             erloes = p['menge'] * preis * (1 - gebuehr)
@@ -170,7 +182,13 @@ def strategie_durchlaufen(st, zustand, daten, cfg, zeit, zeitpunkt):
         if investiert and minuten_seit(p['einstiegszeit'], zeitpunkt) < mindesthaltedauer:
             continue
 
-        if sig == 1 and not investiert and p['bargeld'] > 0 and not feierabend:
+        # Trend gedreht: raus, auch wenn das schnelle Signal noch Kauf sagt
+        if investiert and trend == 0:
+            verkaufen('Trendwechsel')
+            continue
+
+        if (sig == 1 and trend != 0 and not investiert
+                and p['bargeld'] > 0 and not feierabend):
             menge = (p['bargeld'] * (1 - gebuehr)) / preis
             trade_anhaengen(k, [zeit, symbol, 'KAUF', round(preis, 8),
                                 round(menge, 10), round(p['bargeld'], 4),
@@ -203,7 +221,9 @@ def main():
 
     os.makedirs(STAND, exist_ok=True)
 
-    zeitfenster = sorted({st.get('zeitfenster', '1d') for st in cfg['strategien']})
+    zeitfenster = sorted({st.get('zeitfenster', '1d') for st in cfg['strategien']}
+                         | {st['trend_zeitfenster'] for st in cfg['strategien']
+                            if st.get('trend_zeitfenster')})
     print(f"  Zeitfenster: {', '.join(zeitfenster)}")
 
     boerse = ccxt.kraken({'enableRateLimit': True})
