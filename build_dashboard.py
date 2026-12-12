@@ -64,6 +64,18 @@ def fl(x, standard=0.0):
 
 # ------------------------------------------------------------- Chart
 
+def ausduennen(punkte, hoechstens):
+    """Behaelt den gesamten Zeitraum, nimmt aber hoechstens <hoechstens> Punkte.
+    Der letzte Punkt bleibt immer erhalten."""
+    if len(punkte) <= hoechstens:
+        return punkte
+    schritt = len(punkte) / hoechstens
+    gewaehlt = [punkte[int(i * schritt)] for i in range(hoechstens)]
+    if gewaehlt[-1] != punkte[-1]:
+        gewaehlt[-1] = punkte[-1]
+    return gewaehlt
+
+
 def vergleichschart(reihen, start):
     laengen = [len(p) for _, _, p in reihen]
     if not laengen or max(laengen) < 2:
@@ -266,7 +278,7 @@ def main():
                 punkte.append((z['zeit'], float(z['gesamtwert'])))
             except (KeyError, TypeError, ValueError):
                 continue
-        reihen.append((st['name'], farbe, punkte[-600:]))
+        reihen.append((st['name'], farbe, ausduennen(punkte, 600)))
 
         trades = lade_csv(k, 'trades.csv')
         gewinne = [fl(t.get('gewinn_prozent')) for t in trades if t['typ'] == 'VERKAUF']
