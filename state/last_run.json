@@ -4,13 +4,13 @@
   "signale": {
     "day": {
       "AAVE/EUR": {
-        "ma_langsam": 80.8152380952381,
-        "ma_schnell": 81.07375,
+        "ma_langsam": 80.84428571428572,
+        "ma_schnell": 80.97874999999999,
         "signal": 1
       },
       "ADA/EUR": {
-        "ma_langsam": 0.11283680952380952,
-        "ma_schnell": 0.112730125,
+        "ma_langsam": 0.11285995238095238,
+        "ma_schnell": 0.11257187499999999,
         "signal": 0
       },
       "AIR.PA": {
@@ -34,53 +34,53 @@
         "signal": 1
       },
       "ATOM/EUR": {
-        "ma_langsam": 0.8628761904761905,
-        "ma_schnell": 0.8592124999999999,
+        "ma_langsam": 0.8625714285714284,
+        "ma_schnell": 0.8582749999999999,
         "signal": 0
       },
       "AVAX/EUR": {
-        "ma_langsam": 5.190761904761905,
-        "ma_schnell": 5.210125,
+        "ma_langsam": 5.193095238095238,
+        "ma_schnell": 5.206875,
         "signal": 1
       },
       "BCH/EUR": {
-        "ma_langsam": 168.51761904761906,
-        "ma_schnell": 169.13375,
+        "ma_langsam": 168.57714285714286,
+        "ma_schnell": 168.925,
         "signal": 1
       },
       "BTC/EUR": {
-        "ma_langsam": 41639.780952380956,
-        "ma_schnell": 41665.6875,
-        "signal": 1
+        "ma_langsam": 41644.58571428571,
+        "ma_schnell": 41604.9,
+        "signal": 0
       },
       "DOGE/EUR": {
-        "ma_langsam": 0.041512909523809524,
-        "ma_schnell": 0.04149921249999999,
+        "ma_langsam": 0.04149947619047619,
+        "ma_schnell": 0.041405725,
         "signal": 0
       },
       "DOT/EUR": {
-        "ma_langsam": 0.507004761904762,
-        "ma_schnell": 0.506125,
+        "ma_langsam": 0.5070666666666667,
+        "ma_schnell": 0.5052375,
         "signal": 0
       },
       "ETH/EUR": {
-        "ma_langsam": 1302.0100000000002,
-        "ma_schnell": 1306.8799999999999,
+        "ma_langsam": 1302.4528571428573,
+        "ma_schnell": 1305.0025,
         "signal": 1
       },
       "FIL/EUR": {
-        "ma_langsam": 0.35839047619047615,
-        "ma_schnell": 0.35793749999999996,
+        "ma_langsam": 0.35866666666666663,
+        "ma_schnell": 0.35786250000000003,
         "signal": 0
       },
       "LINK/EUR": {
-        "ma_langsam": 6.520560476190476,
-        "ma_schnell": 6.5214925,
-        "signal": 1
+        "ma_langsam": 6.521086190476191,
+        "ma_schnell": 6.51368,
+        "signal": 0
       },
       "LTC/EUR": {
-        "ma_langsam": 39.21523809523809,
-        "ma_schnell": 39.535,
+        "ma_langsam": 39.264761904761905,
+        "ma_schnell": 39.455,
         "signal": 1
       },
       "MC.PA": {
@@ -104,36 +104,36 @@
         "signal": 0
       },
       "SOL/EUR": {
-        "ma_langsam": 51.75190476190477,
-        "ma_schnell": 51.886250000000004,
+        "ma_langsam": 51.769047619047626,
+        "ma_schnell": 51.8025,
         "signal": 1
       },
       "UNI/EUR": {
-        "ma_langsam": 3.5745000000000005,
-        "ma_schnell": 3.56555,
+        "ma_langsam": 3.5741476190476194,
+        "ma_schnell": 3.5595,
         "signal": 0
       },
       "XLM/EUR": {
-        "ma_langsam": 0.10873209523809522,
-        "ma_schnell": 0.10841925,
+        "ma_langsam": 0.10868319047619049,
+        "ma_schnell": 0.10827137499999999,
         "signal": 0
       },
       "XRP/EUR": {
-        "ma_langsam": 0.6920061904761905,
-        "ma_schnell": 0.69181,
+        "ma_langsam": 0.6919752380952381,
+        "ma_schnell": 0.6909799999999999,
         "signal": 0
       }
     },
     "day2": {
       "AAVE/EUR": {
-        "ma_langsam": 80.65285714285714,
-        "ma_schnell": 80.58444444444446,
+        "ma_langsam": 80.57285714285715,
+        "ma_schnell": 80.47555555555556,
         "signal": 0,
-        "trend": 1
+        "trend": 0
       },
       "ADA/EUR": {
-        "ma_langsam": 0.1122395238095238,
-        "ma_schnell": 0.11195122222222222,
+        "ma_langsam": 0.11204757142857143,
+        "ma_schnell": 0.111833,
         "signal": 0,
         "trend": 0
       },
@@ -162,62 +162,62 @@
         "trend": 0
       },
       "ATOM/EUR": {
-        "ma_langsam": 0.8574952380952381,
-        "ma_schnell": 0.8562888888888889,
+        "ma_langsam": 0.856752380952381,
+        "ma_schnell": 0.856,
         "signal": 0,
         "trend": 0
       },
       "AVAX/EUR": {
-        "ma_langsam": 5.205619047619048,
-        "ma_schnell": 5.1946666666666665,
+        "ma_langsam": 5.195809523809523,
+        "ma_schnell": 5.1804444444444435,
         "signal": 0,
         "trend": 1
       },
       "BCH/EUR": {
-        "ma_langsam": 168.54380952380953,
-        "ma_schnell": 168.55,
-        "signal": 1,
+        "ma_langsam": 168.48523809523812,
+        "ma_schnell": 168.3988888888889,
+        "signal": 0,
         "trend": 1
       },
       "BTC/EUR": {
-        "ma_langsam": 41519.65714285714,
-        "ma_schnell": 41379.82222222222,
+        "ma_langsam": 41426.44285714285,
+        "ma_schnell": 41311.711111111115,
         "signal": 0,
         "trend": 0
       },
       "DOGE/EUR": {
-        "ma_langsam": 0.041335809523809525,
-        "ma_schnell": 0.0412526,
+        "ma_langsam": 0.041228176190476196,
+        "ma_schnell": 0.041052366666666666,
         "signal": 0,
         "trend": 0
       },
       "DOT/EUR": {
-        "ma_langsam": 0.5039190476190476,
-        "ma_schnell": 0.5023444444444445,
+        "ma_langsam": 0.5027095238095238,
+        "ma_schnell": 0.5016777777777778,
         "signal": 0,
         "trend": 0
       },
       "ETH/EUR": {
-        "ma_langsam": 1304.107142857143,
-        "ma_schnell": 1300.1366666666665,
+        "ma_langsam": 1300.9504761904761,
+        "ma_schnell": 1296.5844444444444,
         "signal": 0,
         "trend": 1
       },
       "FIL/EUR": {
-        "ma_langsam": 0.3570428571428571,
-        "ma_schnell": 0.35683333333333334,
-        "signal": 0,
+        "ma_langsam": 0.3570857142857143,
+        "ma_schnell": 0.3571333333333333,
+        "signal": 1,
         "trend": 0
       },
       "LINK/EUR": {
-        "ma_langsam": 6.510154285714285,
-        "ma_schnell": 6.4913244444444445,
+        "ma_langsam": 6.494599999999999,
+        "ma_schnell": 6.472408888888889,
         "signal": 0,
         "trend": 0
       },
       "LTC/EUR": {
-        "ma_langsam": 39.42142857142857,
-        "ma_schnell": 39.39666666666667,
+        "ma_langsam": 39.360952380952384,
+        "ma_schnell": 39.288888888888884,
         "signal": 0,
         "trend": 1
       },
@@ -246,26 +246,26 @@
         "trend": 0
       },
       "SOL/EUR": {
-        "ma_langsam": 51.700476190476195,
-        "ma_schnell": 51.56666666666667,
+        "ma_langsam": 51.597619047619055,
+        "ma_schnell": 51.50111111111111,
         "signal": 0,
         "trend": 0
       },
       "UNI/EUR": {
-        "ma_langsam": 3.5518428571428573,
-        "ma_schnell": 3.5462666666666665,
+        "ma_langsam": 3.5459666666666667,
+        "ma_schnell": 3.537422222222222,
         "signal": 0,
         "trend": 0
       },
       "XLM/EUR": {
-        "ma_langsam": 0.10808676190476191,
-        "ma_schnell": 0.10783866666666667,
+        "ma_langsam": 0.10788171428571428,
+        "ma_schnell": 0.10761833333333332,
         "signal": 0,
         "trend": 0
       },
       "XRP/EUR": {
-        "ma_langsam": 0.6885723809523809,
-        "ma_schnell": 0.6873977777777778,
+        "ma_langsam": 0.687847619047619,
+        "ma_schnell": 0.6868455555555557,
         "signal": 0,
         "trend": 0
       }
@@ -639,23 +639,23 @@
   },
   "strategien": {
     "day": {
-      "gesamtwert": 1805.4754128149277,
-      "investiert": 8,
+      "gesamtwert": 1804.3729923407493,
+      "investiert": 6,
       "meldungen": [],
       "name": "Daytrader MA8/21",
       "zeitfenster": "15m"
     },
     "day2": {
-      "gesamtwert": 2103.9523350666846,
-      "investiert": 1,
+      "gesamtwert": 2103.3897252530924,
+      "investiert": 0,
       "meldungen": [
-        "KAUF BCH 0.503922 zu 168.5500"
+        "MA-Signal BCH zu 167.8700 (-0.4 %)"
       ],
       "name": "Daytrader 2/5min",
       "zeitfenster": "2m"
     },
     "extralangsam": {
-      "gesamtwert": 2250.23355588485,
+      "gesamtwert": 2250.23123285788,
       "investiert": 7,
       "meldungen": [],
       "name": "Extra-langsam MA50/200",
@@ -669,7 +669,7 @@
       "zeitfenster": "1d"
     },
     "schnell": {
-      "gesamtwert": 2294.614846834699,
+      "gesamtwert": 2294.020862719389,
       "investiert": 4,
       "meldungen": [],
       "name": "Schnell MA5/20",
@@ -680,35 +680,35 @@
     "AAVE/EUR": {
       "alter_min": 0.0,
       "name": "AAVE",
-      "preis": 80.42,
+      "preis": 80.52,
       "typ": "krypto"
     },
     "ADA/EUR": {
       "alter_min": 0.0,
       "name": "ADA",
-      "preis": 0.111726,
+      "preis": 0.111831,
       "typ": "krypto"
     },
     "AIR.PA": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "Airbus",
       "preis": 199.72000122,
       "typ": "aktie"
     },
     "ALV.DE": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "Allianz",
       "preis": 451.0,
       "typ": "aktie"
     },
     "APC.DE": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "Apple",
       "preis": 307.45001221,
       "typ": "aktie"
     },
     "ASML.AS": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "ASML",
       "preis": 1203.80004883,
       "typ": "aktie"
@@ -728,71 +728,71 @@
     "BCH/EUR": {
       "alter_min": 0.0,
       "name": "BCH",
-      "preis": 168.55,
+      "preis": 167.87,
       "typ": "krypto"
     },
     "BTC/EUR": {
       "alter_min": 0.0,
       "name": "BTC",
-      "preis": 41294.7,
+      "preis": 41267.0,
       "typ": "krypto"
     },
     "DOGE/EUR": {
       "alter_min": 0.0,
       "name": "DOGE",
-      "preis": 0.0410657,
+      "preis": 0.0410175,
       "typ": "krypto"
     },
     "DOT/EUR": {
       "alter_min": 0.0,
       "name": "DOT",
-      "preis": 0.5016,
+      "preis": 0.5015,
       "typ": "krypto"
     },
     "ETH/EUR": {
       "alter_min": 0.0,
       "name": "ETH",
-      "preis": 1296.24,
+      "preis": 1295.0,
       "typ": "krypto"
     },
     "FIL/EUR": {
       "alter_min": 0.0,
       "name": "FIL",
-      "preis": 0.3569,
+      "preis": 0.3572,
       "typ": "krypto"
     },
     "LINK/EUR": {
       "alter_min": 0.0,
       "name": "LINK",
-      "preis": 6.46938,
+      "preis": 6.47437,
       "typ": "krypto"
     },
     "LTC/EUR": {
       "alter_min": 0.0,
       "name": "LTC",
-      "preis": 39.31,
+      "preis": 39.07,
       "typ": "krypto"
     },
     "MC.PA": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "LVMH",
       "preis": 370.5,
       "typ": "aktie"
     },
     "MSF.DE": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "Microsoft",
       "preis": 397.6499939,
       "typ": "aktie"
     },
     "SAP.DE": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "SAP",
       "preis": 183.41999817,
       "typ": "aktie"
     },
     "SIE.DE": {
-      "alter_min": 848.1,
+      "alter_min": 860.1,
       "name": "Siemens",
       "preis": 252.8500061,
       "typ": "aktie"
@@ -800,13 +800,13 @@
     "SOL/EUR": {
       "alter_min": 0.0,
       "name": "SOL",
-      "preis": 51.51,
+      "preis": 51.45,
       "typ": "krypto"
     },
     "UNI/EUR": {
       "alter_min": 0.0,
       "name": "UNI",
-      "preis": 3.536,
+      "preis": 3.5359,
       "typ": "krypto"
     },
     "XLM/EUR": {
@@ -818,9 +818,9 @@
     "XRP/EUR": {
       "alter_min": 0.0,
       "name": "XRP",
-      "preis": 0.6863,
+      "preis": 0.68667,
       "typ": "krypto"
     }
   },
-  "zeit": "2026-12-16T06:36:08+00:00"
+  "zeit": "2026-12-16T06:48:08+00:00"
 }
