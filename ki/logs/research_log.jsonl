@@ -204,3 +204,44 @@
 {"time": "2026-12-19T00:04:08+00:00", "level": "INFO", "msg": "Neue Tageskerzen verarbeitet. Regime-Verteilung: WEAK_BEAR 12, STRONG_BEAR 6, SIDEWAYS 5, STRESS 1. Hybrid hält 0 von 24 Positionen."}
 {"time": "2026-12-19T09:11:41+00:00", "level": "INFO", "msg": "Neue Tageskerzen verarbeitet. Regime-Verteilung: WEAK_BEAR 13, STRONG_BEAR 6, SIDEWAYS 4, STRESS 1. Hybrid hält 0 von 24 Positionen."}
 {"time": "2026-12-20T01:28:54+00:00", "level": "INFO", "msg": "Neue Tageskerzen verarbeitet. Regime-Verteilung: WEAK_BEAR 14, SIDEWAYS 5, STRONG_BEAR 4, STRESS 1. Hybrid hält 0 von 24 Positionen."}
+{"time": "2026-12-20T03:54:11+00:00", "level": "WARN", "msg": "SIE.DE: kleine High/Low-Rundungsfehler repariert"}
+{"time": "2026-12-20T03:54:12+00:00", "level": "INFO", "msg": "Research gestartet: 24 Märkte (16 Krypto, 8 Aktien), Tageskerzen, Daten: kraken+yahoo"}
+{"time": "2026-12-20T03:54:20+00:00", "level": "INFO", "msg": "S001 EMA Trend Following: OOS 231 Trades über alle Märkte, Depot +0.1%, PF 1.02, MaxDD 3.6% -> UNCLEAR"}
+{"time": "2026-12-20T03:54:20+00:00", "level": "INFO", "msg": "S001: Krypto -0.84%/Trade (n=106), Aktien +0.74%/Trade (n=125)"}
+{"time": "2026-12-20T03:54:20+00:00", "level": "INFO", "msg": "S001: am besten in aktie:WEAK_BULL (+1.60%/Trade), am schlechtesten in krypto:WEAK_BULL (-1.31%/Trade)"}
+{"time": "2026-12-20T03:54:23+00:00", "level": "INFO", "msg": "S002 RSI Mean Reversion: OOS 23 Trades über alle Märkte, Depot -0.0%, PF 0.97, MaxDD 0.5% -> INSUFFICIENT"}
+{"time": "2026-12-20T03:54:23+00:00", "level": "INFO", "msg": "S002: Krypto -2.11%/Trade (n=4), Aktien +0.41%/Trade (n=19)"}
+{"time": "2026-12-20T03:54:26+00:00", "level": "INFO", "msg": "S003 Donchian Volatility Breakout: OOS 112 Trades über alle Märkte, Depot +0.4%, PF 1.06, MaxDD 2.7% -> UNCLEAR"}
+{"time": "2026-12-20T03:54:26+00:00", "level": "INFO", "msg": "S003: Krypto -1.05%/Trade (n=43), Aktien +0.81%/Trade (n=69)"}
+{"time": "2026-12-20T03:54:26+00:00", "level": "INFO", "msg": "S003: am besten in aktie:SIDEWAYS (+0.92%/Trade), am schlechtesten in krypto:SIDEWAYS (-0.87%/Trade)"}
+{"time": "2026-12-20T03:54:29+00:00", "level": "INFO", "msg": "S004 Momentum + Volume Confirmation: OOS 222 Trades über alle Märkte, Depot +0.5%, PF 1.06, MaxDD 4.8% -> UNCLEAR"}
+{"time": "2026-12-20T03:54:29+00:00", "level": "INFO", "msg": "S004: Krypto -0.39%/Trade (n=121), Aktien +0.59%/Trade (n=101)"}
+{"time": "2026-12-20T03:54:29+00:00", "level": "INFO", "msg": "S004: am besten in aktie:WEAK_BULL (+1.91%/Trade), am schlechtesten in krypto:SIDEWAYS (-0.25%/Trade)"}
+{"time": "2026-12-20T03:54:32+00:00", "level": "INFO", "msg": "S005 Liquidity Sweep / Stop Hunt Reversal (SMC): OOS 252 Trades über alle Märkte, Depot -6.6%, PF 0.57, MaxDD 7.5% -> NO_EDGE"}
+{"time": "2026-12-20T03:54:32+00:00", "level": "INFO", "msg": "S005: Krypto -0.98%/Trade (n=149), Aktien -0.23%/Trade (n=103)"}
+{"time": "2026-12-20T03:54:32+00:00", "level": "INFO", "msg": "S005: am besten in aktie:SIDEWAYS (-0.22%/Trade), am schlechtesten in krypto:SIDEWAYS (-1.13%/Trade)"}
+{"time": "2026-12-20T03:54:35+00:00", "level": "INFO", "msg": "S006 Bollinger Band Mean Reversion: OOS 175 Trades über alle Märkte, Depot -1.2%, PF 0.76, MaxDD 2.1% -> NO_EDGE"}
+{"time": "2026-12-20T03:54:35+00:00", "level": "INFO", "msg": "S006: Krypto -0.29%/Trade (n=94), Aktien -0.02%/Trade (n=81)"}
+{"time": "2026-12-20T03:54:35+00:00", "level": "INFO", "msg": "S006: am besten in krypto:STRESS (+0.23%/Trade), am schlechtesten in krypto:SIDEWAYS (-0.67%/Trade)"}
+{"time": "2026-12-20T03:54:38+00:00", "level": "INFO", "msg": "S007 Time-Series Momentum (vol-gefiltert): OOS 318 Trades über alle Märkte, Depot -1.7%, PF 0.78, MaxDD 4.2% -> NO_EDGE"}
+{"time": "2026-12-20T03:54:38+00:00", "level": "INFO", "msg": "S007: Krypto -0.66%/Trade (n=164), Aktien +0.41%/Trade (n=154)"}
+{"time": "2026-12-20T03:54:38+00:00", "level": "INFO", "msg": "S007: am besten in aktie:WEAK_BEAR (+0.87%/Trade), am schlechtesten in krypto:WEAK_BULL (-1.29%/Trade)"}
+{"time": "2026-12-20T03:54:40+00:00", "level": "INFO", "msg": "S008 ML Logistic Regression: OOS 159 Trades über alle Märkte, Depot -0.4%, PF 0.86, MaxDD 1.4% -> NO_EDGE"}
+{"time": "2026-12-20T03:54:40+00:00", "level": "INFO", "msg": "S008: Krypto -0.06%/Trade (n=110), Aktien -0.05%/Trade (n=49)"}
+{"time": "2026-12-20T03:54:40+00:00", "level": "INFO", "msg": "S008: am besten in aktie:STRESS (+0.43%/Trade), am schlechtesten in aktie:SIDEWAYS (-0.49%/Trade)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "S009 ML Gradient Boosting: OOS 370 Trades über alle Märkte, Depot -1.7%, PF 0.73, MaxDD 2.2% -> NO_EDGE"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "S009: Krypto -0.12%/Trade (n=243), Aktien -0.08%/Trade (n=127)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "S009: am besten in krypto:STRESS (+0.38%/Trade), am schlechtesten in aktie:WEAK_BEAR (-0.21%/Trade)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "HYBRID: OOS 0 Trades, Depot +0.0%, MaxDD 0.0% -> INSUFFICIENT"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Regime krypto:SIDEWAYS: bevorzugt S008 (n=29, t=3.02)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Benchmark Buy & Hold (alle Märkte, gleicher Zeitraum): -23.7%, MaxDD 39.1%"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S001: v5 ersetzt v3 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S002: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S003: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S004: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S005: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S006: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S007: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S008: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Registry S009: v5 ersetzt v4 (Urteil nicht schlechter, mehr Daten)"}
+{"time": "2026-12-20T03:54:42+00:00", "level": "INFO", "msg": "Research fertig in 31s"}
