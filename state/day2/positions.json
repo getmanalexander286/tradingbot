@@ -36,16 +36,16 @@
     "menge": 0.0
   },
   "ATOM/EUR": {
-    "bargeld": 68.55245660494289,
+    "bargeld": 0.0,
+    "einstieg": 0.89,
+    "einstiegszeit": "2026-12-24T06:53:35+00:00",
+    "menge": 76.82496653682026
+  },
+  "AVAX/EUR": {
+    "bargeld": 58.03053486788931,
     "einstieg": 0.0,
     "einstiegszeit": null,
     "menge": 0.0
-  },
-  "AVAX/EUR": {
-    "bargeld": 0.0,
-    "einstieg": 5.505,
-    "einstiegszeit": "2026-12-24T06:26:14+00:00",
-    "menge": 10.619055953196748
   },
   "BCH/EUR": {
     "bargeld": 0.0,
@@ -54,22 +54,22 @@
     "menge": 0.388092733933654
   },
   "BTC/EUR": {
-    "bargeld": 0.0,
-    "einstieg": 44140.7,
-    "einstiegszeit": "2026-12-24T05:09:55+00:00",
-    "menge": 0.0013988002790367405
-  },
-  "DOGE/EUR": {
-    "bargeld": 0.0,
-    "einstieg": 0.0469293,
-    "einstiegszeit": "2026-12-24T06:17:35+00:00",
-    "menge": 1233.2388018643471
-  },
-  "DOT/EUR": {
-    "bargeld": 60.32073658711555,
+    "bargeld": 62.16471408757364,
     "einstieg": 0.0,
     "einstiegszeit": null,
     "menge": 0.0
+  },
+  "DOGE/EUR": {
+    "bargeld": 57.4930665226009,
+    "einstieg": 0.0,
+    "einstiegszeit": null,
+    "menge": 0.0
+  },
+  "DOT/EUR": {
+    "bargeld": 0.0,
+    "einstieg": 0.5233,
+    "einstiegszeit": "2026-12-24T06:49:35+00:00",
+    "menge": 114.97019429006123
   },
   "ETH/EUR": {
     "bargeld": 58.06292357754185,
@@ -90,10 +90,10 @@
     "menge": 7.4294188481786545
   },
   "LTC/EUR": {
-    "bargeld": 0.0,
-    "einstieg": 39.56,
-    "einstiegszeit": "2026-12-24T06:01:55+00:00",
-    "menge": 1.6270913127316866
+    "bargeld": 64.44380535890097,
+    "einstieg": 0.0,
+    "einstiegszeit": null,
+    "menge": 0.0
   },
   "MC.PA": {
     "bargeld": 100.0,
@@ -120,16 +120,16 @@
     "menge": 0.0
   },
   "SOL/EUR": {
-    "bargeld": 0.0,
-    "einstieg": 55.46,
-    "einstiegszeit": "2026-12-24T05:17:35+00:00",
-    "menge": 1.101412572288826
-  },
-  "UNI/EUR": {
-    "bargeld": 57.94630475085499,
+    "bargeld": 61.10128979580067,
     "einstieg": 0.0,
     "einstiegszeit": null,
     "menge": 0.0
+  },
+  "UNI/EUR": {
+    "bargeld": 0.0,
+    "einstieg": 4.1499,
+    "einstiegszeit": "2026-12-24T06:49:35+00:00",
+    "menge": 13.926996881491787
   },
   "XLM/EUR": {
     "bargeld": 0.0,
@@ -138,9 +138,9 @@
     "menge": 624.1351505829567
   },
   "XRP/EUR": {
-    "bargeld": 0.0,
-    "einstieg": 0.73043,
-    "einstiegszeit": "2026-12-24T05:09:55+00:00",
-    "menge": 84.69573981803633
+    "bargeld": 62.152027100326364,
+    "einstieg": 0.0,
+    "einstiegszeit": null,
+    "menge": 0.0
   }
 }
